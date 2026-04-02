@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="resume.css">
+</head>
+<body>
+
+    <div class="resume-wrapper">
+        <aside class="sidebar">
+            <div class="avatar-block">
+                <img src="หวานแหววอิอิ.jpg" alt="Natthawadee Boonmak" class="avatar">
+            </div>
+
+            <section class="sidebar-section">
+                <h3 class="sidebar-heading">CONTACT</h3>
+                <div class="sidebar-item">
+                    <p class="sidebar-label">Phone</p>
+                    <p class="sidebar-value">0882291365</p>
+                </div>
+                <div class="sidebar-item">
+                    <p class="sidebar-label">Email</p>
+                    <p class="sidebar-value">nattha.boonmak@gmail.com</p>
+                    
+                </div>
+            </section>
+
+            <section class="sidebar-section">
+                <h3 class="sidebar-heading">SKILLS</h3>
+                <ul class="sidebar-list">
+                    <li>HTML / CSS / JavaScript / SQL</li>
+                    <li>Power bi / Excel / word</li>
+                    <li>UX/UI design</li>
+                    <li>System Analysis</li>
+            </section>
+
+            <section class="sidebar-section">
+                <h3 class="sidebar-heading">LANGUAGES</h3>
+                <ul class="sidebar-list">
+                    <li>Thai (Native)</li>
+                    <li>English (Basic)</li>
+                </ul>
+            </section>
+
+            <section class="sidebar-section">
+                <h3 class="sidebar-heading">HOBBIES</h3>
+                <ul class="sidebar-list">
+                    <li>Watch anime / series</li>
+                    <li>Cook food / desserts</li>
+                    <li>Read noval</li>
+                    <li>Listen to podcasts</li>
+                </ul>
+            </section>
+        </aside>
+
+        <main class="content-area">
+            <header class="resume-header">
+                <h1 class="fullname-en">Natthawadee Boonmak</h1>
+                <p class="position-title">Computer Science Student</p>
+            </header>
+
+            <section class="content-section">
+                <h2 class="section-heading">PROFILE</h2>
+                <p class="section-text">
+                   Hello, I am currently a third-year Computer Science student with a cumulative GPA of 3.74. I am highly interested in Business Analyst, 
+                   System Analyst, and data-related roles. I am an ambitious person who is committed to self-development, hardworking, easy to get along with, 
+                   punctual, and always open to learning new things.
+
+                   In addition, I have a positive attitude and an optimistic mindset, and I believe that learning can come from every opportunity. 
+                   I am a kind and friendly person, which allows me to work well with others. I also value taking care of both my physical and mental well-being, 
+                   as I believe a healthy environment greatly supports effective work performance.
+
+                   I am enthusiastic about improving my skills in both technical and communication aspects. I am eager to apply my knowledge, 
+                   grow with the organization, and adapt to new challenges. If given the opportunity to intern, 
+                   I am confident that I can learn quickly, adapt well, and deliver my best effort.
+                </p>
+            </section>
+
+
+            <section class="content-section">
+                <h2 class="section-heading">EDUCATION</h2>
+                <div class="edu-item">
+                    <p class="edu-title">Rajamangala University of Technology Thanyaburi</p>
+                    <p class="edu-subtitle">Bachelor of Science in Computer Science</p>
+                    <p class="edu-year">Academic Year: 3rd Year</p>
+                </div>
+            </section>
+
+            <section class="content-section contact-form-block">
+                <h2 class="section-heading">SEND MESSAGE</h2>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <input type="text" id="fname" name="fname" placeholder="Name">
+                        <input type="text" id="lname" name="lname" placeholder="Last Name">
+                    </div>
+                    <div class="form-row">
+                        <input type="text" id="phone" name="phone" placeholder="Phone">
+                        <input type="email" id="email" name="email" placeholder="Email">
+                    </div>
+                    <div class="form-row">
+                        <textarea id="message" name="message" rows="4" placeholder="Message to me"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send information</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="resume.js"></script>
+</body>
+</html>

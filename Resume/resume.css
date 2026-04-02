@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f4f6fb;
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+}
+
+.resume-wrapper {
+    display: flex;
+    max-width: 950px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+    width: 30%;
+    background: #5a0909;
+    color: white;
+    padding: 30px 25px;
+}
+
+.avatar-block {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.name-short {
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.avatar {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center 10%;
+    border-radius: 50%;
+    border: 1px solid #ffffff;
+}
+
+.sidebar-section {
+    margin-top: 25px;
+}
+
+.sidebar-heading {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ffffff75;
+    padding-bottom: 4px;
+}
+
+.sidebar-item {
+    margin-bottom: 12px;
+}
+
+.sidebar-label {
+    font-size: 12px;
+    opacity: 0.9;
+    margin: 0;
+}
+
+.sidebar-value {
+    font-size: 14px;
+    margin: 0;
+}
+
+.sidebar-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.sidebar-list li {
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+.content-area {
+    width: 70%;
+    padding: 40px 35px;
+}
+
+.resume-header {
+    border-bottom: 3px solid #5a0909;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.fullname-en {
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.position-title {
+    font-size: 16px;
+    margin-top: 5px;
+    font-weight: 400;
+    color: #444;
+}
+
+.content-section {
+    margin-top: 25px;
+}
+
+.section-heading {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2b3d;
+    margin-bottom: 8px;
+}
+
+.section-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.edu-item {
+    padding: 10px;
+    background: #f1f4ff;
+    border-left: 4px solid #5a0909;
+    border-radius: 6px;
+}
+
+.edu-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.edu-subtitle,
+.edu-year {
+    margin: 2px 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.contact-form-block textarea,
+.contact-form-block input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.2s;
+}
+
+.contact-form-block input:focus,
+.contact-form-block textarea:focus {
+    border-color: #5a0909;
+    box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.btn-submit {
+    background: #5a0909;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.22);
+    background: #5a0909;
+}
+
+.btn-submit:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+
+
+.btn-submit:hover {
+    background: #5a0909;
+}
+
+@media (max-width: 768px) {
+    .resume-wrapper {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .sidebar {
+        width: 100%;
+        text-align: center;
+    }
+
+    .content-area {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+    .social-links {
+    margin-top: 10px;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 6px 0;
+    transition: 0.2s ease;
+}
+
+.social-item i {
+    font-size: 16px;
+}
+
+.social-item:hover {
+    opacity: 0.7;
+}
+
+}
